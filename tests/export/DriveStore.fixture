@@ -1,0 +1,7 @@
+package pt.rotadiaria.app;
+// Test double only; serializers are also compiled against the real model during the Android build.
+final class DriveStore {
+    static class Trip { long id,shiftId,start,end,revenueCents,costsCents; double meters; String platform,note; boolean paid,distanceManual; }
+    static class Shift { long id,start,end; }
+    static class Point { long time; double lat,lon,accuracy,incrementalMeters; }
+}

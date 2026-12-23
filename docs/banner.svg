@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
+  <title id="title">Rota Diária</title>
+  <desc id="description">Diário de condução offline; cada quilómetro conta.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B172D"/><stop offset="1" stop-color="#173E52"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#66E3B0"/><stop offset="1" stop-color="#3AB7D5"/></linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="330" rx="32" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#90B8CC" fill="none" stroke-width="2">
+    <path d="M715 0v330M830 0v330M945 0v330M1060 0v330M1175 0v330"/>
+    <path d="M690 70h510M690 150h510M690 230h510M690 310h510"/>
+  </g>
+  <path d="M735 262 C785 263 769 196 826 196 S886 122 944 126 1003 51 1085 69" fill="none" stroke="#09192D" stroke-width="21" stroke-linecap="round"/>
+  <path d="M735 262 C785 263 769 196 826 196 S886 122 944 126 1003 51 1085 69" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#0B172D" stroke="#8AF1D2" stroke-width="6"><circle cx="735" cy="262" r="13"/><circle cx="826" cy="196" r="12"/><circle cx="944" cy="126" r="12"/><circle cx="1085" cy="69" r="15"/></g>
+  <g font-family="system-ui,Segoe UI,sans-serif"><text x="64" y="72" font-size="21" font-weight="700" fill="#66E3B0" letter-spacing="3">DRIVE · TRACK · UNDERSTAND</text><text x="60" y="160" fill="#FFFFFF" font-size="78" font-weight="800" letter-spacing="-2">Rota Diária</text><text x="65" y="210" font-size="29" fill="#B5CDDD">Cada quilómetro conta.</text>
+  <g font-size="17" font-weight="700" fill="#D6F4EA"><rect x="64" y="252" width="115" height="39" rx="19" fill="#214B57"/><text x="83" y="277">ANDROID</text><rect x="192" y="252" width="110" height="39" rx="19" fill="#214B57"/><text x="213" y="277">OFFLINE</text><rect x="315" y="252" width="148" height="39" rx="19" fill="#214B57"/><text x="335" y="277">DADOS LOCAIS</text></g></g>
+</svg>

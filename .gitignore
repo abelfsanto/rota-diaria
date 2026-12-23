@@ -1,0 +1,27 @@
+# Build and local configuration
+/build/
+/out/
+.gradle/
+.idea/
+local.properties
+*.apk
+*.aab
+*.class
+*.dex
+*.jks
+*.keystore
+*.p12
+**/private-signing/
+**/pass
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.gpx
+__pycache__/
+.DS_Store
+Thumbs.db

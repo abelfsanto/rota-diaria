@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Rota Diária</string>
+    <style name="RotaTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#006856</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F1F6F4</item>
+    </style>
+</resources>
